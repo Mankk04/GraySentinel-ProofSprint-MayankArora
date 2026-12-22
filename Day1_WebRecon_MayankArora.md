@@ -92,7 +92,7 @@ A JavaScript alert box appeared, confirming the input is reflected and executed 
 
 ![XSS in search](screenshots/08_xss_search.png)
 
-### Step 7: Record tool versions
+### Step 8: Record tool versions
 ```
 whatweb --version; gobuster --version; curl --version
 ```
