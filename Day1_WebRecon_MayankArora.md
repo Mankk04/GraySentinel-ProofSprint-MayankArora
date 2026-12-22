@@ -83,6 +83,15 @@ The 500 response showed `OWASP Juice Shop (Express ^4.22.1)`, the message `Unexp
 
 ![API error](screenshots/06_api_error.png)
 
+### Step 7: Test the search bar for XSS
+Entered the following into the search bar:
+```
+<iframe src="javascript:alert('XSS')">
+```
+A JavaScript alert box appeared, confirming the input is reflected and executed without sanitisation.
+
+![XSS in search](screenshots/08_xss_search.png)
+
 ### Step 7: Record tool versions
 ```
 whatweb --version; gobuster --version; curl --version
@@ -126,6 +135,12 @@ whatweb --version; gobuster --version; curl --version
 - **Evidence:** Step 1.
 - **Impact:** Directs attackers to the exposed directory.
 - **Remediation:** Protect the path with access control instead of relying on `robots.txt`.
+
+### F7: Reflected XSS in search parameter (High)
+- **Description:** The search bar renders HTML/JavaScript from user input without sanitising it.
+- **Evidence:** Entering `<iframe src="javascript:alert('XSS')">` in the search bar triggers a JavaScript alert (Step 7).
+- **Impact:** An attacker could craft a malicious link that runs arbitrary JavaScript in a victim's browser, potentially stealing session data.
+- **Remediation:** Sanitise and encode all user input before rendering it in the page.
 
 ## 6. Challenges Faced
 - WhatWeb on `localhost` was refused over IPv6 (`::1`). Using `127.0.0.1` fixed it.
