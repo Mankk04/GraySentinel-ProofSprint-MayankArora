@@ -35,10 +35,18 @@ It returned `Disallow: /ftp`.
 ![robots.txt](screenshots/01_robots_txt.png)
 
 ### Step 2: Fingerprint the technology
+
+#### 2a. WhatWeb
 ```
-whatweb -a 3 http://127.0.0.1:3000
+whatweb -a 3 http://127.0.0.1:3000 | tee whatweb.txt
+cat whatweb.txt
 ```
-WhatWeb returned status 200, title "OWASP Juice Shop", HTML5 and script modules. Wappalyzer identified Angular 22.2.3, Zone.js, Node.js, TypeScript, Font Awesome and Google Font API.
+WhatWeb returned status 200, title "OWASP Juice Shop", HTML5, script modules and `X-Frame-Options: SAMEORIGIN`.
+
+![WhatWeb output](screenshots/07_whatweb_versions.png)
+
+#### 2b. Wappalyzer
+I opened `http://localhost:3000` in Firefox and clicked the Wappalyzer extension. It identified Angular 22.2.3, Zone.js, Node.js, TypeScript, Font Awesome and Google Font API.
 
 ![Wappalyzer](screenshots/02_wappalyzer.png)
 
