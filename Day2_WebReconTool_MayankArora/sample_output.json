@@ -1,0 +1,147 @@
+{
+  "target": "http://localhost:3000",
+  "generated_at": "2026-12-23T11:30:37.378799+00:00",
+  "headers": {
+    "status_code": 200,
+    "server": "Not disclosed",
+    "powered_by": "Not disclosed",
+    "present_headers": {
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Permissions-Policy": "payment=(self)"
+    },
+    "missing_headers": [
+      {
+        "header": "Content-Security-Policy",
+        "purpose": "Mitigates XSS and data injection attacks"
+      },
+      {
+        "header": "Strict-Transport-Security",
+        "purpose": "Enforces HTTPS"
+      },
+      {
+        "header": "Referrer-Policy",
+        "purpose": "Controls referrer information leakage"
+      }
+    ],
+    "all_headers": {
+      "Access-Control-Allow-Origin": "*",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Permissions-Policy": "payment=(self)",
+      "X-Recruiting": "/#/jobs",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=0",
+      "Last-Modified": "Sat, 19 Dec 2026 07:20:26 GMT",
+      "ETag": "W/\"2700-1a28d2c6290\"",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Vary": "Accept-Encoding",
+      "Content-Encoding": "br",
+      "Date": "Wed, 23 Dec 2026 11:29:00 GMT",
+      "Connection": "keep-alive",
+      "Keep-Alive": "timeout=5",
+      "Transfer-Encoding": "chunked"
+    }
+  },
+  "technology": [
+    "Angular"
+  ],
+  "robots": {
+    "found": true,
+    "disallowed": [
+      "/ftp"
+    ],
+    "sitemaps": []
+  },
+  "sitemap": {
+    "found": false,
+    "urls": [],
+    "source": null
+  },
+  "paths": [
+    {
+      "path": "/api",
+      "status_code": 500,
+      "length": 2408,
+      "redirect_to": null
+    },
+    {
+      "path": "/apis",
+      "status_code": 500,
+      "length": 2410,
+      "redirect_to": null
+    },
+    {
+      "path": "/ftp",
+      "status_code": 200,
+      "length": 11319,
+      "redirect_to": null
+    },
+    {
+      "path": "/profile",
+      "status_code": 500,
+      "length": 1043,
+      "redirect_to": null
+    },
+    {
+      "path": "/promotion",
+      "status_code": 200,
+      "length": 5863,
+      "redirect_to": null
+    },
+    {
+      "path": "/redirect",
+      "status_code": 500,
+      "length": 2531,
+      "redirect_to": null
+    },
+    {
+      "path": "/rest",
+      "status_code": 500,
+      "length": 2410,
+      "redirect_to": null
+    },
+    {
+      "path": "/restaurants",
+      "status_code": 500,
+      "length": 2424,
+      "redirect_to": null
+    },
+    {
+      "path": "/restore",
+      "status_code": 500,
+      "length": 2416,
+      "redirect_to": null
+    },
+    {
+      "path": "/restored",
+      "status_code": 500,
+      "length": 2418,
+      "redirect_to": null
+    },
+    {
+      "path": "/restricted",
+      "status_code": 500,
+      "length": 2422,
+      "redirect_to": null
+    },
+    {
+      "path": "/robots.txt",
+      "status_code": 200,
+      "length": 28,
+      "redirect_to": null
+    },
+    {
+      "path": "/video",
+      "status_code": 200,
+      "length": 2232676,
+      "redirect_to": null
+    },
+    {
+      "path": "/Video",
+      "status_code": 200,
+      "length": 2232676,
+      "redirect_to": null
+    }
+  ]
+}
